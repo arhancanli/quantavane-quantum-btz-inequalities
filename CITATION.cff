@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this note or the programs, please cite them as below. The inequalities are due to Frassino, Hennigar, Pedraza and Svesko (arXiv:2406.17860) and Bhattacharya, Hennigar, Mann and Zhang (arXiv:2506.19941)."
+title: "Proof of the quantum Penrose and reverse isoperimetric inequalities for charged rotating quantum BTZ black holes"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-30
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-quantum-btz-inequalities"
+references:
+  - type: article
+    title: "Charged rotating quantum black holes"
+    authors:
+      - {family-names: Bhattacharya, given-names: Dyuman}
+      - {family-names: Hennigar, given-names: Robie A.}
+      - {family-names: Mann, given-names: Robert B.}
+      - {family-names: Zhang, given-names: Ming}
+    journal: "JHEP 11 (2025) 165"
+    year: 2025
+    url: "https://arxiv.org/abs/2506.19941"
+  - type: article
+    title: "Quantum inequalities for quantum black holes"
+    authors:
+      - {family-names: Frassino, given-names: Antonia M.}
+      - {family-names: Hennigar, given-names: Robie A.}
+      - {family-names: Pedraza, given-names: Juan F.}
+      - {family-names: Svesko, given-names: Andrew}
+    journal: "Phys. Rev. Lett. 133 (2024) 181501"
+    year: 2024
+    url: "https://arxiv.org/abs/2406.17860"

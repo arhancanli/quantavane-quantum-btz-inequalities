@@ -1,0 +1,165 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm,top=1.9cm,bottom=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\ab}{\bar a}\newcommand{\Vth}{V_{\rm th}}\newcommand{\Mcas}{M_{\rm cas}}\newcommand{\Om}{\Omega_H}
+\newcommand{\half}{\tfrac12}
+\emergencystretch=1.5em
+\title{\vspace{-8mm}Proof of the quantum Penrose and reverse isoperimetric inequalities\\for charged rotating quantum BTZ black holes}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 30 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Bhattacharya, Hennigar, Mann and Zhang tested three inequalities numerically for charged rotating quantum BTZ black holes: the quantum Penrose inequality in three dimensions, a stronger form with angular momentum, and the quantum reverse isoperimetric inequality. We prove them for all values of charge, of rotation with $\ab^2\le1$ and of back-reaction, including the sheet $\kappa=+1$, and give the best constants for $\kappa=-1$. The proof is elementary: in suitable variables mass and spin do not depend on the strength of back-reaction, and the difference of the two sides of the isoperimetric inequality is a sum of non-negative terms. The family has $2\mathcal G_3S\le\pi\ell_3$, so it does not test the inequalities for large black holes.
+\end{abstract}
+
+\section{Introduction and results}
+Quantum BTZ black holes are exact solutions of semiclassical three-dimensional gravity coupled to a strongly interacting conformal field theory with a cutoff. They are obtained by placing a brane in a four-dimensional AdS C-metric \cite{EFW}. The inequalities below were proposed by Frassino, Hennigar, Pedraza and Svesko \cite{FHPS}, as three-dimensional quantum versions of the quantum Penrose inequality of Bousso, Shahbazi-Moghaddam and Toma\v{s}evi\'c \cite{BST} and of the reverse isoperimetric inequality of Cveti\v{c}, Gibbons, Kubiz\v{n}\'ak and Pope \cite{CGKP}. The static charged solutions are due to \cite{CEH,FMMXZ}; the charged rotating solution, the forms with angular momentum and the numerical tests are due to Bhattacharya, Hennigar, Mann and Zhang \cite{BHMZ}. We write (n.m) for equations of \cite{BHMZ}.
+
+\paragraph{What was known.} The simpler cases are already announced as proved. For the solutions treated in \cite{FHPS}, that is the static neutral, the static charged and the neutral rotating one, \cite[p.~36]{BHMZ} says that Mathematica ``could be used to prove the validity of (5.3) exactly'', and \cite[p.~4]{FHPS} says that $R_Q\ge1$ is ``provably true for both the neutral and charged qBTZ black holes''. We have not found a printed proof. For charge and rotation together, and for the inequalities (5.10) and (5.11) with angular momentum, \cite{BHMZ} reports numerical evidence. We found no written proof in searches on 23 and 30 December 2026, which did not cover every preprint server. A preprint of S.~Yao (Zenodo 25562452, December 2026) discusses the scope of the general inequality of \cite{BST} for a four-dimensional Schwarzschild black hole; in the parts that we read, quantum BTZ black holes do not occur.
+
+\paragraph{The family.} Let $\ell,\ell_3>0$, $\kappa\in\{-1,0,1\}$ and $q,a\ge0$, and
+\begin{equation}
+H(r)=\frac{r^2}{\ell_3^2}+\kappa-\frac{\mu\ell}{r}+\frac{q^2\ell^2+a^2}{r^2},\qquad G(x)=1-\kappa x^2-\mu x^3+\Bigl(\frac{a^2}{\ell_3^2}-q^2\Bigr)x^4 ,\label{HG}
+\end{equation}
+with $H(r_+)=0$, $G(x_1)=0$, $r_+,x_1>0$, $G'(x_1)\ne0$. Put $\ab=ax_1^2/\ell_3$, $\Delta=2/|G'(x_1)|$, $\nu=\ell/\ell_3$ and let $\mathcal G=\mathcal G_3=G_4/(2\ell)=G_3/\sqrt{1+\nu^2}$ be the renormalised Newton constant. By (2.25), (2.27) and (2.41),
+\begin{equation}
+8\mathcal GM=\Delta^2\Bigl(\frac{4\ab^2}{x_1^2}-\kappa(1+\ab^2)\Bigr),\quad 4\mathcal GJ=\ab x_1\ell_3\Delta^2(q^2x_1+\mu),\quad \frac{2\mathcal GS}{\pi}=\frac{\Delta x_1(r_+^2+a^2x_1^2)}{\ell+r_+x_1},\label{MJS}
+\end{equation}
+where $S=S_{\rm gen}$ is the generalised entropy, and $\Mcas=-1/(8\mathcal G)$. Temperature, angular velocity, potential and extended volume are the derivatives of $M$ in the first law $dM=T\,dS+\Om dJ+\Phi\,dQ+V_3\,dP_3+\mu_3\,dc_3$, at fixed $G_3$ and fixed three-dimensional gauge coupling, with $P_3$, $c_3$ from (2.50), (2.51). Further $\Vth=V_3+\half\pi\nu^2\ell_3^2$ and, in three dimensions, $R_Q=\sqrt{\Vth/\pi}\,\big/\,(2\mathcal GS/\pi)$.
+
+\begin{theorem}\label{T1} Let $\ab^2\le1$. For every $\kappa$, $\ell$, $\ell_3$, $q$ and $a$:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[(i)] $\displaystyle 8\mathcal G(M-\Mcas)>\frac1{\ell_3^2}\Bigl(\frac{2\mathcal GS}{\pi}\Bigr)^2$, the strict form of $(5.3)$;
+\item[(ii)] if $S\ge\pi\sqrt{\ell_3J/\mathcal G}$, then $\displaystyle 8\mathcal G(M-\Mcas)>\frac1{\ell_3^2}\Bigl(\frac{2\mathcal GS}{\pi}\Bigr)^2+\Bigl(\frac{2\pi J}{S}\Bigr)^2$, the strict form of $(5.11)$. Hence also $(5.10)$.
+\end{itemize}
+Part (ii) holds for $\ab^2<4$. The number $4$ is sharp: there is equality for $q=0$, $\kappa=-1$, $r_+x_1=\ell_3$, $\nu=\frac14$, $\ab^2=4$, and the inequality fails for some solutions with $\ab^2$ as close to $4$ from above as one likes.
+\end{theorem}
+\begin{theorem}\label{T2} Let $\ab^2\le1$ and $\kappa\in\{-1,0\}$. Then left side minus right side is at least $\frac89$ in (i) and at least $\frac{\sqrt3}2$ in (ii). Both constants are attained for $\kappa=0$ and approached, but not attained, for $\kappa=-1$. For $\kappa=+1$ the best constant is $0$ in both.
+\end{theorem}
+\begin{theorem}\label{T3} Let $\ab^2\le 2$ and $\nu>0$. Then $\Vth/\pi>(2\mathcal GS/\pi)^2$, that is $R_Q>1$, for every $\kappa$ and every charge. The difference is the explicit sum \eqref{F} below. The number $2$ is sharp: for every value of $\ab^2$ above $2$ the inequality fails for $q=0$ and small $\nu$ and $\ell_3/(r_+x_1)$.
+\end{theorem}
+In \cite{BHMZ} the inequality $R_Q\ge1$ is stated for thermally stable black holes; Theorem~\ref{T3} does not use stability. The black holes in \cite{FHPS} that violate it have $\ab^2>1$ by \cite[p.~40]{BHMZ}; by Theorem~\ref{T3} they have $\ab^2>2$. The condition $\ab^2<1$ is part of the definition of the black hole:
+\begin{proposition}\label{P4} (a) If $r_+$ is the largest root of $H$, and simple, then $T>0$ if and only if $\ab^2<1$. (b) If $\ab^2>1$, the angle circle on the brane is timelike at large radius. (c) For the inequality $(5.11)$ the condition cannot be dropped: $q=0$, $\kappa=-1$, $r_+x_1=\ell_3$, $\nu=\frac{17}{80}$, $x_1^2=\frac{63}{16}$, $\ab^2=\frac{81}{16}$ gives a solution with $x_1^2,r_+^2,\mu x_1,T,\nu>0$ and $S>\pi\sqrt{\ell_3J/\mathcal G}$ for which left side minus right side is $-\frac{64}{225}$.
+\end{proposition}
+The solution in (c) is not a black hole with outer horizon $r_+$, since $H'(r_+)<0$. The condition $\ab^2<1$ is stated in Section~5.2 of \cite{BHMZ}. It is not listed in Section~5.1, and we use it throughout. In \cite{FHPS} the solutions with $\ab^2>1$ are those with $\alpha>\alpha_{\rm ext}$.
+\begin{proposition}\label{P5} If $\ab^2\le1$, then $2\mathcal GS\le\pi\ell_3$.
+\end{proposition}
+So the family never contains a black hole with more entropy than a BTZ black hole of radius $\ell_3$, and when $M\ge0$ part (i) follows from this bound alone.
+\begin{lemma}\label{L6} If $\ab^2\le1$, the angle circle on the brane is spacelike for all $r\ge r_+$, for every $\kappa$.
+\end{lemma}
+If moreover $\ab^2<1$ and $r_+$ is the largest root of $H$, then $\bar t$ in (2.23) is a time function on the brane for $r>r_+$, because $g^{\bar t\bar t}=-g_{\bar\phi\bar\phi}/\bigl(Hr^2\Delta^4(1-\ab^2)^2\bigr)<0$. So this region contains no closed timelike curves. This is relevant for $\kappa=+1$, which \cite[p.~11]{BHMZ} sets aside because of naked closed timelike curves and \cite[p.~38]{BHMZ} names as a target for future work.
+
+\paragraph{Limits.} These are theorems about one explicit family. They do not prove a quantum Penrose inequality for general states, and by Proposition~\ref{P5} they give no evidence for $S>\pi\ell_3/(2\mathcal G)$.
+
+\section{The variables}
+Set $\ell_3=1$. Put $p=\ab^2$, $Y=-\kappa x_1^2$, $c=q^2x_1^4$, $t=(r_+x_1)^{-2}$, $w=\ell/(r_+x_1)>0$, so $\nu^2=w^2/t$, and
+\[K=1+Y+p,\qquad b=K+2-2p,\qquad B=b+c,\qquad k=K-cw,\qquad \sigma=\frac{k^2t}{(1+t)^2}\le\frac{k^2}4 .\]
+$G(x_1)=0$ gives $\mu x_1^3=K-c$, and then $x_1G'(x_1)=4p-4c-3(K-c)+2Y=-B$, so $\Delta=2x_1/|B|$. The equation $x_1^2H(r_+)=0$ reads $\frac1t-Y-w(K-c)+cw^2+pt=0$; adding $K-Y=1+p$ on both sides we get
+\begin{equation}
+(1+w)\,k=\frac{(1+t)(1+pt)}t .\label{H}
+\end{equation}
+So $k>0$ and $K\ge k>0$. With $m=8\mathcal GM$, $j=4\mathcal GJ$ and $s=2\mathcal GS/\pi$, \eqref{MJS} and \eqref{H} become
+\begin{equation}
+m=\frac{4(Y(1+p)+4p)}{B^2},\qquad j=\frac{4\sqrt p\,K}{B^2},\qquad s=\frac{2(1+pt)}{\sqrt t\,(1+w)|B|}=\frac{2\sqrt\sigma}{|B|}.\label{mjs}
+\end{equation}
+For given $(p,Y,c)$ the mass and the spin are fixed, and only $s$ still depends on the back-reaction. This is the idea of the proof. Expanding both sides, which are quadratic in $Y,p,c$, one finds $B^2+4(Y(1+p)+4p)=K^2+8K+2cb+c^2$. Hence, with $(2\pi J/S)^2=j^2/s^2$,
+\begin{equation}
+(1+m-s^2)B^2=K^2+8K+2cb+c^2-4\sigma,\qquad \frac{j^2}{s^2}=\frac{4pK^2}{\sigma B^2}.\label{key}
+\end{equation}
+Let $W=1+m-s^2-j^2/s^2$ and $f(\sigma)=4\sigma+4pK^2/\sigma$. The condition in Theorem~\ref{T1}(ii) is $s^2\ge j$, that is $\sigma\ge\sqrt p\,K$, and $f$ is increasing exactly there.
+
+\section{Proof of Theorems \ref{T1} and \ref{T2}}
+\paragraph{Theorem \ref{T1}.} (i) If $p\le1$, then $b\ge K>0$, and $4\sigma\le K^2$. By \eqref{key}, $(1+m-s^2)B^2\ge8K+2cb+c^2>0$.
+
+(ii) Here $\sqrt p\,K\le\sigma\le K^2/4$, so $f(\sigma)\le f(K^2/4)=K^2+16p$ and
+\begin{equation}
+WB^2\ge 8K-16p+2cb+c^2,\qquad K\ge4\sqrt p .\label{star}
+\end{equation}
+For $0<p<4$ this gives $8K-16p\ge16\sqrt p\,(2-\sqrt p)>0$ and $b\ge2+2\sqrt p\,(2-\sqrt p)>0$; for $p=0$, $K>0$ and $b>0$. So $W>0$. Since $\sqrt{1+(8\mathcal GJ)^2}\ge1$, (5.10) follows.
+
+Sharpness. Let $c=0$, $t=1$, $w=2(1+p)/K-1$. Then $k=K$, $\sigma=K^2/4$ and $WB^2=8K-16p$. For $p=4$, $K=8$ we get $w=\frac14$, $Y=3$, $W=0$. For $p=P^2$ with $P$ slightly above $2$ and $K=4P$ we get $w=(1-P)^2/(2P)>0$, $Y=4P-1-P^2>0$ and $WB^2=16P(2-P)<0$. Proposition~\ref{P4}(c) is $P=\frac94$, $K=10$: here $Y=\frac{63}{16}$, $w=\frac{17}{80}$, $B=\frac{15}8$ and $W=-1/B^2$.\qed
+
+\paragraph{Theorem \ref{T2}.} Now $Y\ge0$, so $K\ge1+p$. As $8K-16p=8b-16$ and $2cb+c^2=B^2-b^2$, \eqref{star} says $W\ge1-(4-b)^2/B^2$.
+
+\emph{Case $K\le2(1+p)$, that is $b\le4$.} Then $W\ge V(b):=1-(4-b)^2/b^2=8(b-2)/b^2$, which increases for $b\le4$, so we may insert the smallest $K$. Let $P=\sqrt p$. If $P\le2-\sqrt3$, then $1+p\ge4P$; we insert $K=1+p$, and $V(3-p)=8(1-p)/(3-p)^2$ decreases in $p$ and has the value $\frac{\sqrt3}2$ at $P=2-\sqrt3$. If $P\ge2-\sqrt3$, we insert $K=4P$; then $V=4v/(1+v)^2$ with $v=P(2-P)\le1$, which increases in $P$ and has the value $\frac{\sqrt3}2$ at $P=2-\sqrt3$. For $\kappa=-1$ the bound is strict: in the first case $K>1+p$, and in the second equality needs $P=2-\sqrt3$, $K=4P=1+p$.
+
+For (i), \eqref{key} and $4\sigma\le K^2$ give $1+m-s^2\ge1+(8K-b^2)/B^2\ge\min(1,8K/b^2)$. The function $8K/(K+2-2p)^2$ on $[1+p,2(1+p)]$ is smallest at an end, where it is $8(1+p)/(3-p)^2\ge\frac89$ or $1+p\ge1$. Equality with $\frac89$ needs $p=0$ and $K=1$, that is $Y=0$ and $\kappa=0$.
+
+\emph{Case $K>2(1+p)$.} We show that both differences are at least $1$. For $c=0$, \eqref{H} and \eqref{key} give
+\begin{equation}
+m-s^2-\frac{j^2}{s^2}=\frac{4w(1+pt)\bigl[1+pt-(1+w)(p+t)\bigr]}{t(1+w)^2B^2},\label{E}
+\end{equation}
+which vanishes at $w=0$ (the BTZ relation). Let $t_1<t_2$ be the solutions of $(1+t)(1+pt)/t=K$; if $p=0$ there is only $t_1$, and we read $t_2=\infty$. At $t=1$ the left side is $2(1+p)<K$, so $t_1<1<t_2$. Let $\tau_i=t_i/(1+t_i)^2$ and $\tau^*=\max\tau_i$. Applying \eqref{E} at $c=w=0$, $t=t_i$, where $\sigma=K^2\tau_i$ and $B=b$, we get $f(K^2\tau_i)=K^2+8K-b^2$. We claim $\sigma\le K^2\tau^*$. If $t\notin(t_1,t_2)$, then $t/(1+t)^2\le\tau^*$ and $k\le K$. If $t\in(t_1,t_2)$, then $\sigma\le(1+pt)^2/t$ by \eqref{H}; this is a convex function of $t$, so it is at most its larger end value, which is $K^2\tau^*$ (for $p=0$ it decreases from $K^2\tau_1$). Under the condition of (ii) $f$ is increasing from $\sigma$ on, so $f(\sigma)\le K^2+8K-b^2$ and $WB^2\ge b^2+2cb+c^2=B^2$. For (i), without that condition, $4\sigma\le4K^2\tau^*\le f(K^2\tau^*)=K^2+8K-b^2$, and $(1+m-s^2)B^2\ge B^2$ in the same way.
+
+\emph{The constants are best.} Let $c=0$, $t=1$, $w=2(1+p)/K-1$, so that $4\sigma=K^2$. For $\kappa=0$ we have $K=1+p$ and $w=\nu=1$; $p=0$ gives $\frac89$ in (i), and $P=2-\sqrt3$ gives $\frac{\sqrt3}2$ in (ii). For $\kappa=-1$ let $Y\to0$. For $\kappa=+1$ let $p=c=0$ and $K\to0$: the difference $(8K+K^2-4\sigma)/(K+2)^2$ tends to $0$, as noted for static black holes in \cite[p.~4]{FHPS}, and it is positive by Theorem~\ref{T1}.\qed
+
+\section{The first law and the proof of Theorem \ref{T3}}
+We need $V_3=(\partial M/\partial P_3)_{S,J,Q,c_3}$. Let $U=\sqrt{1+\nu^2}$. By (2.42) and (2.55) the charge is, at fixed $G_3$ and $g_3$, a constant times $U\Delta qx_1=2U\sqrt c/|B|$. At fixed $\nu$ and $\ell_3$ the first law is the identity
+\begin{equation}
+dm=4\pi T\,ds+2\Om\,dj+\frac{16(1-p)w}{1+pt}\,\frac{\sqrt c}{B}\,d\Bigl(\frac{\sqrt c}{B}\Bigr),\label{first}
+\end{equation}
+\begin{equation}
+4\pi T=\frac{\Delta(1-p)}{1+pt}H'(r_+),\qquad\Om=\frac{\ab+a/r_+^2}{1+pt},\qquad pt=\frac{a^2x_1^2}{r_+^2}.\label{TOm}
+\end{equation}
+It follows by differentiating \eqref{mjs} with respect to $t$, $p$ and $c$ at fixed $\nu$, with $x_1^2r_+H'(r_+)=\frac2t+w(K-c)-2cw^2-2pt$; this is a direct calculation, repeated in \texttt{check\_identities.py}. $T$ and $\Om$ are the temperature and the angular velocity of the horizon. (For $\kappa=0$ a rescaling makes one parameter redundant, and \eqref{first} is used at $Y=0$, the common boundary of the sheets $\kappa=\pm1$.)
+
+Now keep $t,p,c$ fixed and change $\nu$ with $\nu\ell_3/U$ fixed; this keeps $c_3$ fixed. Then $d\ln\ell_3=-U^{-2}d\ln\nu$ and $d(8\pi G_3P_3)=2U^{-1}d\ln\nu$ at $\ell_3=1$. With $M=mU/(8G_3)$, $S=\pi s\ell_3U/(2G_3)$, $J=j\ell_3U/(4G_3)$ and $'=d/d\ln\nu$, the first law gives
+\begin{equation}
+\begin{split}
+\frac{2V_3}\pi={}&\nu^2m+U^2m'-4\pi Ts\Bigl[\nu^2-1+U^2\frac{s'}s\Bigr]-2\Om j\Bigl[\nu^2-1+U^2\frac{j'}j\Bigr]\\
+&-\frac{16(1-p)wc}{(1+pt)B^2}\Bigl[\nu^2-U^2\frac{B'}B\Bigr].
+\end{split}\label{V}
+\end{equation}
+By \eqref{H}, $k'=-\frac w{1+w}k$, and $B'=K'=k'+cw$. We keep $K'$, which comes from the numerators of $m$ and $j$, apart. The powers of $B$ in the denominators of $m$, $s$, $j$ and of the charge then contribute to \eqref{V} the term $U^2B'/B$ with the coefficient
+\begin{equation}
+-2m+4\pi Ts+4\Om j+\frac{16(1-p)wc}{(1+pt)B^2}=\frac{4(1-p)w}{(1+w)B}.\label{CB}
+\end{equation}
+So one power of $B$ drops out, all terms have the denominator $B^2$, and one finds
+\begin{equation}
+\begin{split}
+2B^2\Bigl(\frac{\Vth}\pi-s^2\Bigr)={}&\frac{8w\Lambda}{t(1+w)^2}+\frac{w^2k^2}t\Bigl[1+\frac{8(1-p)t^2}{(1+t)^2(1+pt)}\Bigr]\\
+&+cw\Bigl\{8p+\frac{2w}t\bigl[k(1+w)+2(1-p)\bigr]+\frac{cw(1+w)^2}t\Bigr\},\qquad \Lambda=2-p+p(3-p)t+p^2t^2 .
+\end{split}\label{F}
+\end{equation}
+\emph{Proof of Theorem \ref{T3}.} If $p\le1$, then $\Lambda\ge2-p>0$, every term in \eqref{F} is $\ge0$ and the first is positive. Let $1<p\le2$. Then $\Lambda>0$. By \eqref{H}, $k(1+w)+2-2p\ge(1+\sqrt p)^2+2-2p=3-p+2\sqrt p>0$. The square bracket in the second term is positive because
+\[(1+t)^2(1+pt)-8(p-1)t^2=1+(2+p)t+(9-6p)t^2+pt^3>0:\]
+for $p\le\frac32$ no coefficient is negative, and for $\frac32<p\le2$ the sum is at least $1+t(\frac72-3t+\frac32t^2)>0$, as $9<21$. If $p>2$, $c=0$, $w=t^3$ and $t\to0$, the right side of \eqref{F} divided by $8w/t$ tends to $2-p<0$, and the inequality fails; here $Y=k-1-p>0$, so $\kappa=-1$.\qed
+
+At $\nu=0$, \eqref{F} gives the classical relation $\Vth/\pi=s^2$. Without charge and rotation it reads $\Vth/\pi-s^2=\bigl(8z^3\nu+\frac12\nu^2(1+2z^2+9z^4)\bigr)/(1+3z^2+2\nu z^3)^2$ with $z=\sqrt t$.
+
+\section{Proof of Propositions \ref{P4}, \ref{P5} and Lemma \ref{L6}}
+\emph{Proposition \ref{P4}.} (a) By \eqref{TOm} the sign of $T$ is the sign of $(1-p)H'(r_+)$, and $H'>0$ at the largest root if it is simple. (b) By (2.23) the square of the circumference radius is $(1-p)\Delta^2r^2$ plus a constant, up to terms that vanish for $r\to\infty$. (c) was shown in Section~3; from \eqref{H} and \eqref{TOm}, $r_+^2=\frac{16}{63}$, $\mu x_1^3=10$ and $2\pi T=\frac{208}{97}$.\qed
+
+\emph{Proposition \ref{P5}.} $s=2\sqrt\sigma/B\le K/(K+2-2p+c)\le1$. If $m\ge0$, then $1+m\ge1\ge s^2$, and $1+m=s^2$ is impossible: $s=1$ needs $p=1$ and $c=0$, and then $m=8/K>0$.\qed
+
+\emph{Lemma \ref{L6}.} On the brane $x=0$ the metric is $-H\,dt^2+dr^2/H+r^2(d\phi-a\,dt/r^2)^2$, and the angle circle is the direction $\partial_{\bar\phi}=\Delta(\partial_\phi-\ab\,\partial_t)$. With $y=1/r$ and $a=\ab/x_1^2$ its norm is
+\[\frac{g_{\bar\phi\bar\phi}}{\Delta^2}=\frac{1-p}{y^2}+\frac{p\,(2-\kappa x_1^2)}{x_1^2}+p\,(\ell\mu y-q^2\ell^2y^2).\]
+Since $1+p-\kappa x_1^2=K>0$ by \eqref{H}, we have $\kappa x_1^2<2$. If the last bracket is $\ge0$, the sum is positive (for $p=0$ because of the first term). Where the last bracket is negative it is decreasing in $y>0$, because it is concave and zero at $y=0$; so there the whole sum is at least its value at $r_+$, which is $(r_++a^2x_1^2/r_+)^2>0$ because $H(r_+)=0$.\qed
+
+\section{Remarks on printed formulas}
+We use the first law as the definition of the potentials. For readers who compare formulas we list how some printed expressions are related to it. Theorems~\ref{T1} to~\ref{T3} do not depend on this list: they need only (2.25), (2.27), (2.41) and the first law. The journal version of \cite{BHMZ} prints (2.20), (2.40), (2.42), (2.45), (2.56), (5.14) and (A.11) in the same way.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item The charge (2.55) is twice (2.42), by (2.26) and (2.35), and the potential (2.57) is (2.45) divided by $1+a^2x_1^2/r_+^2$. The first law holds with (2.55) and (2.57), and we use these two. The integral in (2.42) is the flux on one side of the brane; (2.55) counts both sides, as (2.41) does. The factor in $\Phi$ appears when the generator $\partial_{\bar t}+\Om\partial_{\bar\phi}$ of the horizon, see (2.38), is used in (2.44).
+\item We use the first expression for $T$ in (2.40). The second one agrees with it after multiplication by $1-\ab^2$, and (2.56) after a change of the overall sign.
+\item The complete expression (A.1)--(A.11) for $V_3$ agrees with \eqref{F} if the first term of $O_V$ in (A.11) is read as $-\alpha^2$, as in (2.52). In (2.20) we read $a/r^2$ for $a/r$, as in (2.2) and (2.37).
+\item In \cite[(42), (43)]{FHPS} the denominators of $M,S,J,V_3$ read $1+3z^2+2\nu z^3-\alpha^2(1-4\nu z^3+3z^4)$, as in the line for $T$ there; the numerator of $M$ contains $\alpha^2(1+4z^2+\dots)$, and the second term of $\mathcal N_1$ contains the factor $1+\alpha^2(1-z^2)$. With these readings $M$ and $V_3$ agree exactly with the definitions.
+\item The exponent of $\Vth$ in (5.13), (5.14) is read as $1/(D-1)$, as in \cite[(8)]{FHPS}. The left side of \cite[(6)]{FHPS} has $8\pi\mathcal G_3$ where (5.3) has $8\mathcal G_3$; we prove (5.3), the stronger form.
+\end{itemize}
+
+\section{Programs and status}
+The proofs do not depend on programs. Two short programs that share no code accompany this note. \texttt{check\_identities.py} verifies \eqref{H}, \eqref{key}, \eqref{E}, \eqref{first}, \eqref{CB} and \eqref{F} as identities of rational functions. \texttt{check\_definitions.py} starts from \eqref{HG} and \eqref{MJS} only. In exact fractions it computes the derivatives of $M$ at 80 rational points, 66 of them with charge, compares them with \eqref{TOm}, \eqref{F} and with printed formulas named in Section~6, and tests the theorems at 2500 further rational points. Each contains wrong variants which it has to reject.
+
+AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proof has not been formalized in a proof assistant.
+
+\begin{thebibliography}{9}\small\setlength{\itemsep}{1pt}
+\bibitem{BHMZ} D.~Bhattacharya, R.~A.~Hennigar, R.~B.~Mann, M.~Zhang, Charged rotating quantum black holes, JHEP 11 (2025) 165, arXiv:2506.19941. Equation and page numbers of arXiv version 3.
+\bibitem{BST} R.~Bousso, A.~Shahbazi-Moghaddam, M.~Toma\v{s}evi\'c, Quantum Penrose inequality, Phys.\ Rev.\ Lett.\ 123 (2019) 241301, arXiv:1908.02755.
+\bibitem{CEH} A.~Climent, R.~Emparan, R.~A.~Hennigar, Chemical potential and charge in quantum black holes, JHEP 08 (2024) 150, arXiv:2404.15148.
+\bibitem{CGKP} M.~Cveti\v{c}, G.~W.~Gibbons, D.~Kubiz\v{n}\'ak, C.~N.~Pope, Black hole enthalpy and an entropy inequality for the thermodynamic volume, Phys.\ Rev.\ D 84 (2011) 024037, arXiv:1012.2888.
+\bibitem{EFW} R.~Emparan, A.~M.~Frassino, B.~Way, Quantum BTZ black hole, JHEP 11 (2020) 137, arXiv:2007.15999.
+\bibitem{FMMXZ} Y.~Feng, H.~Ma, R.~B.~Mann, Y.~Xue, M.~Zhang, Quantum charged black holes, JHEP 08 (2024) 184, arXiv:2404.07192.
+\bibitem{FHPS} A.~M.~Frassino, R.~A.~Hennigar, J.~F.~Pedraza, A.~Svesko, Quantum inequalities for quantum black holes, Phys.\ Rev.\ Lett.\ 133 (2024) 181501, arXiv:2406.17860. Equation and page numbers of the arXiv version.
+\end{thebibliography}
+\end{document}
